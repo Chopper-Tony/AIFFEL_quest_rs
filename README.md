@@ -1,4 +1,4 @@
-README.md # AIFFEL_quest_rs
+# AIFFEL_quest_rs
 
 아이펠(AIFFEL) AI 리서처 20기 과정에서 수행한 퀘스트와 프로젝트를 기록하고 관리하는 저장소입니다.
 
